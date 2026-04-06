@@ -1,0 +1,32 @@
+{
+  "replacements": [
+    {"from": "sandbox_read_file", "to": "read_file"},
+    {"from": "sandbox_write_file", "to": "write_file"},
+    {"from": "sandbox_edit_file", "to": "edit_file"},
+    {"from": "sandbox_exec_command", "to": "exec"},
+
+    {"from": "search_web", "to": "web_search"},
+    {"from": "get_web_page_contents", "to": "web_fetch"},
+
+    {"from": "search_internal", "to": "(nanobot:no-internal-search)"},
+
+    {"from": "slides_activate", "to": "(nanobot:unsupported-native)"},
+    {"from": "doc_activate", "to": "(nanobot:unsupported-native)"},
+    {"from": "assign_data_analysis_agent", "to": "(nanobot:unsupported-native)"},
+
+    {"from": "browser_activate", "to": "(recommend:mcp-browser)"},
+    {"from": "browser_navigate", "to": "(recommend:mcp-browser)"},
+    {"from": "browser_click", "to": "(recommend:mcp-browser)"},
+    {"from": "browser_input", "to": "(recommend:mcp-browser)"},
+    {"from": "browser_scroll", "to": "(recommend:mcp-browser)"},
+
+    {"from": "generate_image", "to": "(recommend:external-image-service)"},
+    {"from": "generate_video_queued", "to": "(recommend:external-video-service)"},
+    {"from": "generate_speech", "to": "(recommend:external-tts-service)"}
+  ],
+  "frontmatter": {
+    "allowed_keys": ["name", "description", "metadata", "always"],
+    "drop_keys": ["label", "capabilities", "tool_use_rules", "file_rules", "deliverable_standards"],
+    "metadata_key_preference": ["nanobot", "openclaw"]
+  }
+}
